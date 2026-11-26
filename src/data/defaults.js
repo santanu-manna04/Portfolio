@@ -5,7 +5,7 @@ export const defaultProfile = {
   intro:
     'I enjoy building the parts of web applications users never see: APIs, authentication, and databases. I am focused on writing scalable, well-structured backend code with Node.js.',
   location: 'India',
-  email: '',
+  email: 'sanmanna04@gmail.com',
   github: 'https://github.com/',
   linkedin: 'https://www.linkedin.com/',
   instagram: 'https://www.instagram.com/',
@@ -41,16 +41,7 @@ export const defaultProjects = [
     technologies: ['Node.js', 'Express.js', 'MongoDB', 'Multer', 'JWT'],
     features: ['User authentication', 'Video uploading', 'Media management', 'Video streaming'],
     categories: ['Backend', 'Full Stack', 'JavaScript'],
-    githubUrl: '', liveUrl: '', thumbnail: '', screenshots: [],
-  },
-  {
-    _id: 'blog-app',
-    title: 'Blog Application',
-    description: 'A blogging application with accounts and full post management.',
-    technologies: ['Node.js', 'Express.js', 'MongoDB'],
-    features: ['User authentication', 'CRUD operations', 'Profile management'],
-    categories: ['Backend', 'JavaScript'],
-    githubUrl: '', liveUrl: '', thumbnail: '', screenshots: [],
+    githubUrl: '', liveUrl: '', thumbnail: 'images/projects/streambox.png', screenshots: [],
   },
 ];
 
@@ -77,7 +68,7 @@ export const defaultAbout = {
     { title: 'Started programming', text: 'Began with core programming concepts and JavaScript fundamentals.' },
     { title: 'B.Tech at Brainware University', text: 'Studying Computer Science and Engineering with a specialisation in AI & ML.' },
     { title: 'Backend with Node.js', text: 'Learned Express.js, MongoDB, JWT authentication and REST API design.' },
-    { title: 'Building projects', text: 'Built Stream Box and a Blog Application to apply what I learned.' },
+    { title: 'Building projects', text: 'Built Stream Box to apply what I learned.' },
     { title: 'Deployment and tooling', text: 'Exploring Docker, Nginx and AWS EC2 to ship applications.' },
   ],
 };

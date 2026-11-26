@@ -14,7 +14,6 @@ export default function MainLayout() {
   return (
     <>
       <a href="#main" className="skip-link">Skip to content</a>
-      <div className="bg-orbs" aria-hidden="true" />
       <Navbar />
       <AnimatePresence mode="wait">
         <PageTransition key={location.pathname}><Outlet /></PageTransition>
