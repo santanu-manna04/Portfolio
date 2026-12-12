@@ -6,16 +6,16 @@ export const defaultProfile = {
     'I enjoy building the parts of web applications users never see: APIs, authentication, and databases. I am focused on writing scalable, well-structured backend code with Node.js.',
   location: 'India',
   email: 'sanmanna04@gmail.com',
-  github: 'https://github.com/',
-  linkedin: 'https://www.linkedin.com/',
+  github: 'https://github.com/santanu-manna04',
+  linkedin: 'https://www.linkedin.com/in/santanu-manna-04/',
   instagram: 'https://www.instagram.com/',
-  profileImage: '',
-  resumeUrl: '',
+  profileImage: 'profileimg.jpeg',
+  resumeUrl: 'resume.pdf',
   stats: [
-    { label: 'Projects Completed', value: 2 },
-    { label: 'Technologies Learned', value: 22 },
-    { label: 'Certificates Earned', value: 0 },
-    { label: 'Years of Coding', value: 0 },
+    { label: 'Projects Completed', value: 1 },
+    { label: 'Technologies Learned', value: 20},
+    { label: 'Certificates Earned', value: 3 },
+    { label: 'Years of Coding', value: 4 },
   ],
 };
 
@@ -25,10 +25,10 @@ export const skillCategories = ['Programming Languages', 'Backend Development', 
 
 const s = (category, names) => names.map((name) => ({ _id: `${category}-${name}`, name, category, level: null }));
 export const defaultSkills = [
-  ...s('Programming Languages', ['JavaScript', 'Java', 'Python']),
+  ...s('Programming Languages', ['JavaScript', 'Python']),
   ...s('Backend Development', ['Node.js', 'Express.js', 'REST APIs', 'JWT Authentication', 'Middleware', 'MVC Architecture']),
-  ...s('Database', ['MongoDB', 'Mongoose', 'SQL']),
-  ...s('Tools', ['Git', 'GitHub', 'Postman', 'VS Code', 'Docker', 'AWS EC2', 'Nginx']),
+  ...s('Database', ['MongoDB', 'Mongoose']),
+  ...s('Tools', ['Git', 'GitHub', 'Postman', 'VS Code', 'Docker', 'AWS', 'Nginx']),
   ...s('Frontend', ['HTML', 'CSS', 'React.js']),
 ];
 
@@ -45,7 +45,26 @@ export const defaultProjects = [
   },
 ];
 
-export const defaultCertificates = [];
+export const defaultCertificates = [
+  {
+    _id: 'idustrial-training',
+    title: 'Industrial Training on Full Stack Development',
+    file: '/images/certificates/industrialtraining.jpg',
+    fileType: 'image',
+  },
+  {
+    _id: 'internship',
+    title: 'Internship Certificate',
+    file: '/images/certificates/internship.jpg',
+    fileType: 'image',
+  },
+  {
+    _id: 'final-year-certificate',
+    title: 'Pass-Out Certificate',
+    file: '/images/certificates/finalyear.jpg',
+    fileType: 'image',
+  },
+];
 
 export const defaultServices = [
   { _id: 'sv1', icon: 'server', title: 'Backend Development', description: 'Building backend applications using Node.js and Express.js.' },
