@@ -9,7 +9,7 @@ export const defaultProfile = {
   github: 'https://github.com/santanu-manna04',
   linkedin: 'https://www.linkedin.com/in/santanu-manna-04/',
   instagram: 'https://www.instagram.com/',
-  profileImage: 'profileimg.jpeg',
+  profileImage: '/images/profile/profileimg.jpeg',
   resumeUrl: 'resume.pdf',
   stats: [
     { label: 'Projects Completed', value: 1 },
